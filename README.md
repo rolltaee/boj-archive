@@ -21,10 +21,10 @@
 ## 폴더 구조
 ```text
 .
-├── bronze/
-├── silver/
-├── gold/
-├── platinum/
+├── Bronze/
+├── Silver/
+├── Gold/
+├── Platinum/
 └── README.md
 ```
 
