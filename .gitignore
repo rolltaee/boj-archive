@@ -1,3 +1,4 @@
 *.exe
 *.out
 .vscode/
+update_readme.py
